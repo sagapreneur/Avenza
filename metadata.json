@@ -1,0 +1,6 @@
+{
+  "name": "Avenza - Premium Real Estate Platform",
+  "description": "A luxury real estate discovery and property management platform for exceptional architectural residences, investment properties, and private estates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

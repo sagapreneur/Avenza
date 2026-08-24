@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Georgia', 'Cormorant Garamond', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --color-stone-canvas: #F5F2ED;
+  --color-stone-subtle: #E5E1DA;
+  --color-stone-muted: #EBE7DC;
+  --color-stone-border: #E0DDD2;
+  --color-stone-deep: #D0CCC0;
+  
+  --color-charcoal-900: #1A1A1A;
+  --color-charcoal-800: #242424;
+  --color-charcoal-700: #2C2D30;
+  --color-charcoal-600: #4B4D54;
+  --color-charcoal-500: #71737D;
+  --color-charcoal-400: #9B9DA8;
+  
+  --color-accent-olive: #5A5A40;
+  --color-accent-olive-hover: #4A4A30;
+  --color-bronze-500: #5A5A40;
+  --color-bronze-600: #4A4A30;
+  --color-bronze-400: #8C8C6B;
+  --color-bronze-100: #F5F2ED;
+  
+  --color-forest-900: #16221A;
+  --color-forest-800: #203126;
+  --color-forest-700: #2C4334;
+  --color-forest-100: #EBF1ED;
+}
+
+body {
+  background-color: #F5F2ED;
+  color: #1A1A1A;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar and smooth aesthetics */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E5E1DA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B5B0A4;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5A5A40;
+}

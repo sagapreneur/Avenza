@@ -1,11 +1,51 @@
-<div align="center">
+PROJECT NAME:
+Avenza
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+CATEGORY:
+Real Estate
 
-  <h1>Built with AI Studio</h2>
+PROJECT TYPE:
+Real Estate Digital Platform
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+PLATFORMS:
+Website
+Web Application
+Mobile Experience
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+SERVICES:
+Web Development
+UI/UX Design
+CRM Development
+Mobile App Development
 
-</div>
+PRIMARY ROUTE:
+ /work/avenza
+
+DESCRIPTION:
+A premium real estate platform combining property discovery,
+lead management, appointments and mobile experiences.
+
+KEY FEATURES:
+Property Discovery
+Advanced Search
+Property Details
+Saved Properties
+Enquiries
+Appointments
+Agent Management
+CRM
+Analytics
+Mobile Experience
+
+TECHNOLOGY:
+React
+TypeScript
+Tailwind CSS
+Framer Motion
+
+BACKEND:
+None
+Frontend mock data only
+
+PORTFOLIO STATUS:
+Ready for Kardecode portfolio integration
